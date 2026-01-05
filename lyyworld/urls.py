@@ -17,6 +17,11 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
+import lyyadmin.views
+
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', lyyadmin.views.index),
+    path('getNews/', lyyadmin.views.getNews), #新增一個 URL 路徑對應到 getNews 視圖
+    path('myhome/', lyyadmin.views.myhome), #lyy 首頁
 ]
